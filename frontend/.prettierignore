@@ -1,0 +1,4 @@
+src/lib/schema.d.ts
+dist
+playwright-report
+test-results
