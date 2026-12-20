@@ -1,0 +1,4 @@
+kind,external_id,course_code,term,day,status,eligible,title,credits,grade,gpa,cgpa
+attendance,fictional-session-124,DEMO101,Example term,2024-10-15,attended,true,,,,,
+history,fictional-attempt-563,DEMO101,Example term,2024-12-15,,,Fictional Algorithms,3,A,,
+overviews,fictional-overview-68,,Example term,2024-12-30,,,,3,,4.0,4.0

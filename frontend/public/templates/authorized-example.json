@@ -1,0 +1,31 @@
+{
+  "attendance": [
+    {
+      "external_id": "fictional-session-124",
+      "course_code": "DEMO101",
+      "term": "Example term",
+      "session": {"day": "2024-10-15", "status": "attended", "eligible": true}
+    }
+  ],
+  "history": [
+    {
+      "external_id": "fictional-attempt-563",
+      "course_code": "DEMO101",
+      "term": "Example term",
+      "result": {
+        "course_key": "DEMO101",
+        "title": "Fictional Algorithms",
+        "term": "Example term",
+        "completed_on": "2024-12-15",
+        "credits": "3",
+        "grade": "A"
+      }
+    }
+  ],
+  "overviews": [
+    {
+      "external_id": "fictional-overview-68",
+      "result": {"term": "Example term", "as_of": "2024-12-30", "credits": "3", "gpa": "4.0", "cgpa": "4.0", "classification": "authorized_import"}
+    }
+  ]
+}
